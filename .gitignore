@@ -1,0 +1,9 @@
+node_modules/
+dist/
+reference/
+analysis/frames8/
+analysis/sheets/
+screenshots/
+release/
+*.local
+.env*
